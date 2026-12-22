@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+
+Sitemap: https://rockyjaat47.github.io/mithsana/sitemap.xml
