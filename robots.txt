@@ -4,5 +4,7 @@ Disallow: /api/
 Disallow: /cart
 Disallow: /checkout
 Disallow: /account
+Disallow: /admin
+Disallow: /order/
 
 Sitemap: https://rockyjaat47.github.io/mithsana/sitemap.xml

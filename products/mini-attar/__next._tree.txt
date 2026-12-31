@@ -1,8 +1,8 @@
-:HL["/mithsana/_next/static/chunks/1zesg0x1tm_d2.css","style"]
+:HL["/mithsana/_next/static/chunks/1m19lp-zcczoi.css","style"]
 :HL["/mithsana/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/mithsana/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/mithsana/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"mini-attar","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"products","h":64,"c":"$Q2"}]]
-0:{"b":"z7jrw-DvKRCdzYwRSCCol","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"jwuQD5Dho9FX6P_dkX7m5","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
